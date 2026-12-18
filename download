@@ -1,0 +1,15 @@
+# Files that should NOT be copied into the Docker image context
+.git
+.gitignore
+.vscode
+.idea
+node_modules
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Project metadata not needed inside the image
+Dockerfile
+.dockerignore
+README.md

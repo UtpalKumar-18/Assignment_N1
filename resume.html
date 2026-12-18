@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ================= META & TITLE ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | N. Nanditha — Computer Science Student</title>
+    <meta name="description" content="Professional resume of N. Nanditha, Computer Science and Engineering student (CGPA 9.31). Printable A4 layout.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563EB'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23F8FAFC' font-family='Georgia'%3EN%3C/text%3E%3C/svg%3E">
+
+    <!-- ================= GOOGLE FONTS ================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ================= FONT AWESOME ICONS ================= -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- ================= SHARED STYLESHEET ================= -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-badge">N</span>
+                <span class="brand-text">Nanditha<span class="brand-dot">.</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html"   class="nav-link" data-page="index">Home</a></li>
+                    <li><a href="resume.html"  class="nav-link active" data-page="resume">Resume</a></li>
+                    <li><a href="biodata.html" class="nav-link" data-page="biodata">Bio-data</a></li>
+                    <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= PAGE BANNER ================= -->
+        <section class="page-hero">
+            <div class="orb orb-1"></div>
+            <div class="container">
+                <span class="section-tag">MY RESUME</span>
+                <h1 class="page-title">Professional <span class="text-gradient">Resume</span></h1>
+                <p class="page-sub">A clean, printable CV — use the button below to print or save as PDF (A4).</p>
+            </div>
+        </section>
+
+        <section class="section resume-section">
+            <div class="container">
+
+                <!-- Toolbar with print button (hidden when printing via CSS) -->
+                <div class="resume-toolbar no-print reveal">
+                    <p><i class="fa-solid fa-circle-info"></i> Tip: printing uses a dedicated A4 print stylesheet — white background, dark text, navigation hidden.</p>
+                    <!-- window.print() is triggered by js/script.js -->
+                    <button id="printBtn" class="btn btn-primary"><i class="fa-solid fa-print"></i> PRINT / DOWNLOAD RESUME</button>
+                </div>
+
+                <!-- ================= RESUME SHEET (two-column on desktop) ================= -->
+                <article class="resume-sheet" id="resumeSheet">
+
+                    <!-- RESUME HEADER -->
+                    <header class="resume-header">
+                        <div class="resume-photo-wrap">
+                            <!-- Small version of the original photograph -->
+                            <img src="images/profile.jpg" alt="N. Nanditha" class="resume-photo">
+                        </div>
+                        <div class="resume-head-info">
+                            <h1 class="resume-name">N. NANDITHA</h1>
+                            <p class="resume-role">Computer Science Student</p>
+                            <ul class="resume-contact">
+                                <li><i class="fa-solid fa-location-dot"></i> Bengaluru, Karnataka, India</li>
+                                <li><i class="fa-solid fa-envelope"></i> <a href="mailto:nandithasingh72@gmail.com">nandithasingh72@gmail.com</a></li>
+                                <li><i class="fa-solid fa-phone"></i> <a href="tel:+917892934472">+91 7892934472</a></li>
+                                <li><i class="fa-brands fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/nanditha-singh-0a8a33320/" target="_blank" rel="noopener noreferrer">linkedin.com/in/nanditha-singh-0a8a33320</a></li>
+                                <li><i class="fa-brands fa-github"></i> <a href="https://github.com/nandithasingh22" target="_blank" rel="noopener noreferrer">github.com/nandithasingh22</a></li>
+                            </ul>
+                        </div>
+                    </header>
+
+                    <div class="resume-body">
+                        <!-- ============ LEFT COLUMN (sidebar) ============ -->
+                        <aside class="resume-sidebar">
+
+                            <!-- SECTION 3 — TECHNICAL SKILLS -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-code"></i> Technical Skills</h2>
+                                <div class="resume-skill-group">
+                                    <h3>Programming Languages</h3>
+                                    <ul class="chip-list">
+                                        <li><i class="fa-solid fa-c"></i> C</li>
+                                        <li><i class="fa-brands fa-java"></i> Java</li>
+                                        <li><i class="fa-brands fa-python"></i> Python</li>
+                                    </ul>
+                                </div>
+                                <div class="resume-skill-group">
+                                    <h3>Core Computer Science</h3>
+                                    <ul class="chip-list">
+                                        <li><i class="fa-solid fa-diagram-project"></i> Data Structures &amp; Algorithms</li>
+                                    </ul>
+                                </div>
+                                <div class="resume-skill-group">
+                                    <h3>Web Technologies</h3>
+                                    <ul class="chip-list">
+                                        <li><i class="fa-brands fa-html5"></i> HTML5</li>
+                                        <li><i class="fa-brands fa-css3-alt"></i> CSS3</li>
+                                        <li><i class="fa-brands fa-js"></i> JavaScript</li>
+                                    </ul>
+                                </div>
+                                <div class="resume-skill-group">
+                                    <h3>Database</h3>
+                                    <ul class="chip-list">
+                                        <li><i class="fa-solid fa-database"></i> SQL</li>
+                                    </ul>
+                                </div>
+                            </section>
+
+                            <!-- SECTION 4 — CERTIFICATIONS -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-award"></i> Certifications</h2>
+                                <ul class="resume-list">
+                                    <li>
+                                        <strong>Getting Started with AI</strong>
+                                        <span>IBM</span>
+                                    </li>
+                                    <li><strong>AWS</strong><span>Amazon Web Services</span></li>
+                                </ul>
+                            </section>
+
+                            <!-- SECTION 6 — ADDITIONAL INFORMATION (editable placeholders) -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-plus-circle"></i> Additional Information</h2>
+                                <!-- EDIT: Replace the placeholders below with your actual strengths / achievements. Do not invent achievements. -->
+                                <ul class="resume-list editable-list">
+                                    <li class="editable">Interest in web development and AI-based applications </li>
+                                    <li class="editable">Problem-solving, teamwork and continuous learning </li>
+                                </ul>
+                            </section>
+                        </aside>
+
+                        <!-- ============ RIGHT COLUMN (main) ============ -->
+                        <div class="resume-main">
+
+                            <!-- SECTION 1 — PROFESSIONAL SUMMARY -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-user"></i> Professional Summary</h2>
+                                <p class="resume-summary">
+                                    Motivated Computer Science and Engineering student with a strong academic foundation
+                                    and a CGPA of 9.31. Interested in programming, software development, problem-solving and
+                                    web technologies. Possesses foundational knowledge of C, Java, Python, HTML, CSS,
+                                    JavaScript and SQL, with an enthusiasm for learning and applying technical concepts.
+                                </p>
+                            </section>
+
+                            <!-- SECTION 2 — EDUCATION (timeline) -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+                                <div class="timeline timeline-compact">
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-card resume-edu">
+                                            <div class="resume-edu-top">
+                                                <h3>Bachelor of Engineering (BE)</h3>
+                                                <span class="timeline-badge">Current</span>
+                                            </div>
+                                            <p class="timeline-inst">Computer Science and Engineering</p>
+                                            <!-- EDIT: Replace with your actual college name -->
+                                            <p class="editable">Bangalore Institute of Technology </p>
+                                            <ul class="timeline-meta">
+                                                <li><i class="fa-solid fa-layer-group"></i> 3rd Year</li>
+                                                <li><i class="fa-solid fa-calendar"></i> 5th Semester</li>
+                                                <li><i class="fa-solid fa-star"></i> CGPA: 9.31</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-card resume-edu">
+                                            <h3>12th Standard (PUC)</h3>
+                                            <p class="timeline-inst">Vidya Jyothi PU College, Kolar</p>
+                                            <ul class="timeline-meta">
+                                                <li><i class="fa-solid fa-graduation-cap"></i> Passing Year: 2023</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="timeline-dot"></div>
+                                        <div class="timeline-card resume-edu">
+                                            <h3>10th Standard (SSLC)</h3>
+                                            <p class="timeline-inst">Vivekananda High School, Malur</p>
+                                            <ul class="timeline-meta">
+                                                <li><i class="fa-solid fa-graduation-cap"></i> Passing Year: 2021</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <!-- SECTION 5 — PROJECTS (editable placeholder — no invented projects) -->
+                            <section class="resume-block">
+                                <h2 class="resume-heading"><i class="fa-solid fa-briefcase"></i> Projects</h2>
+                                <div class="project-entry"><h3>Fruit Quality Transparency and Tracking System</h3></div>
+                                <div class="project-entry"><h3>CINEMATCH – AI Movie Recommendation System</h3></div>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand">
+                    <span class="brand-badge">N</span>
+                    <span class="brand-text">Nanditha<span class="brand-dot">.</span></span>
+                </a>
+                <p class="footer-about">
+                    Computer Science and Engineering student from Bengaluru, Karnataka —
+                    passionate about programming, problem-solving and web development.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get in Touch</h4>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:nandithasingh72@gmail.com">nandithasingh72@gmail.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+917892934472">+91 7892934472</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Bengaluru, Karnataka, India</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year">2026</span> N. Nanditha. All rights reserved. | Built with HTML, CSS, JavaScript &amp; jQuery</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- ================= JQUERY (CDN) + SHARED CUSTOM SCRIPT ================= -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
